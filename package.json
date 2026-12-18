@@ -4,9 +4,15 @@
   "private": true,
   "description": "Hape Schools recruitment portal",
   "main": "server.js",
-  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
-  "engines": {"node": ">=20"},
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
+    "@supabase/supabase-js": "^2.50.0",
     "bcryptjs": "^2.4.3",
     "better-sqlite3": "^11.8.1",
     "connect-sqlite3": "^0.9.15",
