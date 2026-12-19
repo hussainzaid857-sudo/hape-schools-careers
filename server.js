@@ -144,13 +144,15 @@ async function initializeAdmin() {
 }
 
 app.get("/", async (req, res) => {
-  const { data: jobs = [] } = await supabase
+  const { data, error } = await supabase
     .from("jobs")
     .select("*")
     .eq("active", true)
     .gte("deadline", new Date().toISOString().slice(0, 10))
     .order("id", { ascending: false })
     .limit(3);
+    if (error) throw error;
+const jobs = data || [];
 
   const cards = jobs.map(j => `
   <article class="job">
