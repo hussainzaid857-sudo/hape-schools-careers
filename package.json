@@ -1,4 +1,4 @@
- {
+{
   "name": "hape-schools-careers",
   "version": "1.0.0",
   "private": true,
@@ -7,9 +7,9 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js"
-  },"node": "26.x"
+  },
   "engines": {
-   
+    "node": "26.x"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.50.0",
@@ -21,4 +21,4 @@
     "helmet": "^8.0.0",
     "multer": "^2.0.2"
   }
- }
+}
